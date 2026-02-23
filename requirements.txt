@@ -1,0 +1,24 @@
+# Retail Doctor - Dependencies
+# Core framework
+smolagents>=1.24.0
+huggingface-hub>=0.25.0
+
+# LLM & Vision
+google-genai>=1.0.0
+litellm>=1.50.0
+
+# Web scraping & search
+duckduckgo-search>=7.0.0
+beautifulsoup4>=4.12.0
+httpx>=0.27.0
+
+# Data validation
+pydantic>=2.9.0
+
+# UI
+streamlit>=1.40.0
+
+# Utilities
+python-dotenv>=1.0.0
+Pillow>=10.0.0
+loguru>=0.7.0
